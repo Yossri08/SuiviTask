@@ -1,0 +1,243 @@
+2025-08-09 02:49:03 [INFO] - DB connection OK
+2025-08-09 02:49:03 [INFO] - Server listening on port 3000
+2025-08-09 02:58:17 [INFO] - Task created (id=1)
+2025-08-11 15:33:52 [INFO] - DB connection OK
+2025-08-11 15:33:53 [INFO] - Server listening on port 3000
+2025-08-11 15:44:56 [INFO] - Score calculated for task 1: 65
+2025-08-11 15:50:02 [INFO] - DB connection OK
+2025-08-11 15:50:03 [INFO] - Server listening on port 3000
+2025-08-11 15:50:23 [INFO] - Nouveau log créé: Tâche créée (Task ID: 1)
+2025-08-13 00:00:50 [INFO] - DB connection OK
+2025-08-13 00:00:51 [INFO] - Server listening on port 3000
+2025-08-13 00:07:32 [INFO] - Score calculated for task 1: 65
+2025-08-13 00:09:12 [INFO] - Score calculated for task 1: 65
+2025-08-13 00:10:19 [INFO] - Score calculated for task 1: 65
+2025-08-13 00:12:08 [INFO] - DB connection OK
+2025-08-13 00:12:09 [INFO] - Server listening on port 3000
+2025-08-13 00:14:41 [INFO] - DB connection OK
+2025-08-13 00:14:49 [INFO] - Server listening on port 3000
+2025-08-13 00:17:01 [INFO] - DB connection OK
+2025-08-13 00:17:02 [INFO] - Server listening on port 3000
+2025-08-13 00:36:42 [INFO] - DB connection OK
+2025-08-13 00:36:42 [INFO] - Server listening on port 3000
+2025-08-13 00:36:47 [INFO] - Score calculated for task 1: 65
+2025-08-13 00:38:22 [INFO] - Task created (id=2)
+2025-08-13 00:38:52 [INFO] - Score calculated for task 2: 95
+2025-08-13 00:38:52 [WARN] - Automatic alert created for task 2 (score=95)
+2025-08-20 01:39:22 [INFO] - DB connection OK
+2025-08-20 01:39:23 [INFO] - Server listening on port 3000
+2025-08-20 01:39:35 [INFO] - Task created (id=3)
+2025-08-20 01:41:16 [INFO] - Score calculated for task 3: 100
+2025-08-20 01:41:16 [WARN] - Automatic alert created for task 3 (score=100)
+2025-08-20 01:43:42 [INFO] - Task created (id=4)
+2025-08-20 01:43:53 [INFO] - Score calculated for task 4: 81.5
+2025-08-20 01:43:53 [WARN] - Automatic alert created for task 4 (score=81.5)
+2025-08-25 23:50:44 [INFO] - Task created (id=5)
+2025-08-25 23:50:54 [INFO] - Score calculated for task 5: 83.5
+2025-08-25 23:50:54 [WARN] - Automatic alert created for task 5 (score=83.5)
+2025-08-26 00:00:45 [INFO] - Task created (id=6)
+2025-08-26 00:00:54 [INFO] - Score calculated for task 6: 95.5
+2025-08-26 00:00:54 [WARN] - Automatic alert created for task 6 (score=95.5)
+2025-08-26 00:01:25 [INFO] - Task created (id=7)
+2025-08-26 00:01:32 [INFO] - Score calculated for task 7: 100
+2025-08-26 00:01:32 [WARN] - Automatic alert created for task 7 (score=100)
+2025-08-26 00:02:16 [INFO] - Task created (id=8)
+2025-08-26 00:02:25 [INFO] - Score calculated for task 8: 95
+2025-08-26 00:02:25 [WARN] - Automatic alert created for task 8 (score=95)
+2025-08-26 00:02:40 [INFO] - Task created (id=9)
+2025-08-26 00:02:50 [INFO] - Score calculated for task 9: 75.5
+2025-08-26 00:04:13 [INFO] - DB connection OK
+2025-08-26 00:04:13 [INFO] - Server listening on port 3000
+2025-08-26 00:06:44 [INFO] - DB connection OK
+2025-08-26 00:06:45 [INFO] - Server listening on port 3000
+2025-08-26 00:07:09 [INFO] - Task created (id=10)
+2025-08-26 00:07:19 [INFO] - Score calculated for task 10: 52.5
+2025-08-26 00:09:23 [INFO] - Task created (id=11)
+2025-08-26 00:09:37 [INFO] - Score calculated for task 11: 67.5
+2025-08-26 00:10:59 [INFO] - Task created (id=12)
+2025-08-26 00:11:11 [INFO] - Score calculated for task 12: 70
+2025-08-26 00:29:51 [INFO] - Task created (id=13)
+2025-08-26 00:30:06 [INFO] - Score calculated for task 13: 70
+2025-08-26 00:30:55 [INFO] - Task created (id=14)
+2025-08-26 00:31:55 [INFO] - Score calculated for task 14: 75
+2025-08-26 00:32:58 [INFO] - Task created (id=15)
+2025-08-26 00:33:05 [INFO] - Score calculated for task 15: 77.5
+2025-08-26 00:33:16 [INFO] - Task created (id=16)
+2025-08-26 00:33:25 [INFO] - Score calculated for task 16: 77.5
+2025-08-26 00:33:48 [INFO] - Task created (id=17)
+2025-08-26 00:33:58 [INFO] - Score calculated for task 17: 77.5
+2025-08-26 00:34:25 [INFO] - Task created (id=18)
+2025-08-26 00:34:49 [INFO] - Score calculated for task 18: 75
+2025-08-26 00:35:18 [INFO] - Task created (id=19)
+2025-08-26 00:35:31 [INFO] - Score calculated for task 19: 72.5
+2025-08-26 00:36:09 [INFO] - Task created (id=20)
+2025-08-26 00:36:18 [INFO] - Score calculated for task 20: 62.5
+2025-08-26 00:36:55 [INFO] - Task created (id=21)
+2025-08-26 00:37:02 [INFO] - Score calculated for task 21: 67.5
+2025-08-26 00:37:10 [INFO] - Task created (id=22)
+2025-08-26 00:37:16 [INFO] - Score calculated for task 22: 82.5
+2025-08-26 00:37:16 [WARN] - Automatic alert created for task 22 (score=82.5)
+2025-08-26 00:37:25 [INFO] - Task created (id=23)
+2025-08-26 00:37:34 [INFO] - Score calculated for task 23: 92.5
+2025-08-26 00:37:34 [WARN] - Automatic alert created for task 23 (score=92.5)
+2025-08-26 00:42:46 [INFO] - Task created (id=24)
+2025-08-26 00:43:11 [INFO] - Score calculated for task 24: 90
+2025-08-26 00:43:11 [WARN] - Automatic alert created for task 24 (score=90)
+2025-08-26 00:44:41 [INFO] - Task created (id=25)
+2025-08-26 00:44:48 [INFO] - Score calculated for task 25: 95
+2025-08-26 00:44:48 [WARN] - Automatic alert created for task 25 (score=95)
+2025-08-26 00:48:44 [INFO] - DB connection OK
+2025-08-26 00:48:45 [INFO] - Server listening on port 3000
+2025-08-26 00:49:05 [INFO] - Task created (id=26)
+2025-08-26 00:50:01 [INFO] - Score calculated for task 26: 85
+2025-08-26 00:50:01 [WARN] - Automatic alert created for task 26 (score=85)
+2025-08-26 00:50:12 [INFO] - Task created (id=27)
+2025-08-26 00:50:19 [INFO] - Score calculated for task 27: 85
+2025-08-26 00:50:19 [WARN] - Automatic alert created for task 27 (score=85)
+2025-08-26 00:50:46 [INFO] - Task created (id=28)
+2025-08-26 00:50:54 [INFO] - Score calculated for task 28: 85
+2025-08-26 00:50:54 [WARN] - Automatic alert created for task 28 (score=85)
+2025-08-26 00:51:35 [INFO] - Task created (id=29)
+2025-08-26 00:51:46 [INFO] - Score calculated for task 29: 85
+2025-08-26 00:51:46 [WARN] - Automatic alert created for task 29 (score=85)
+2025-08-26 01:02:28 [INFO] - DB connection OK
+2025-08-26 01:02:37 [INFO] - Server listening on port 3000
+2025-08-26 01:02:52 [INFO] - Task created (id=30)
+2025-08-26 01:03:04 [INFO] - Score calculated for task 30: 85
+2025-08-26 01:03:04 [WARN] - Automatic alert created for task 30 (score=85)
+2025-08-26 01:03:27 [INFO] - Task created (id=31)
+2025-08-26 01:03:37 [INFO] - Score calculated for task 30: 85
+2025-08-26 01:03:37 [WARN] - Automatic alert created for task 30 (score=85)
+2025-08-26 01:03:51 [INFO] - Score calculated for task 31: 85
+2025-08-26 01:03:51 [WARN] - Automatic alert created for task 31 (score=85)
+2025-08-26 01:04:33 [INFO] - Task created (id=32)
+2025-08-26 01:04:42 [INFO] - Score calculated for task 32: 85
+2025-08-26 01:04:43 [WARN] - Automatic alert created for task 32 (score=85)
+2025-08-26 01:05:30 [INFO] - Task created (id=33)
+2025-08-26 01:05:41 [INFO] - Score calculated for task 33: 60
+2025-08-26 01:10:09 [INFO] - DB connection OK
+2025-08-26 01:10:09 [INFO] - Server listening on port 3000
+2025-08-26 01:10:28 [INFO] - Score calculated for task 33: 67.5
+2025-08-26 01:10:38 [INFO] - Task created (id=34)
+2025-08-26 01:10:46 [INFO] - Score calculated for task 34: 60
+2025-08-26 01:11:00 [INFO] - Task created (id=35)
+2025-08-26 01:11:09 [INFO] - Score calculated for task 35: 60
+2025-08-26 01:11:18 [INFO] - Task created (id=36)
+2025-08-26 01:11:27 [INFO] - Score calculated for task 36: 62.5
+2025-08-26 01:16:00 [INFO] - Task created (id=37)
+2025-08-26 01:16:23 [INFO] - Score calculated for task 37: 67.5
+2025-08-26 01:16:43 [INFO] - Task created (id=38)
+2025-08-26 01:16:57 [INFO] - Score calculated for task 38: 70
+2025-08-26 01:18:38 [INFO] - Task created (id=39)
+2025-08-26 01:18:48 [INFO] - Score calculated for task 39: 72.5
+2025-08-26 15:36:47 [INFO] - Task created (id=40)
+2025-08-26 15:36:56 [INFO] - Score calculated for task 40: 80
+2025-08-26 15:36:56 [WARN] - Automatic alert created for task 40 (score=80)
+2025-08-26 18:48:02 [INFO] - Task created (id=41)
+2025-08-26 18:48:11 [INFO] - Score calculated for task 41: 75
+2025-08-27 01:10:27 [INFO] - Task created (id=42)
+2025-08-27 01:10:31 [INFO] - Score calculated for task 41: 75
+2025-08-27 01:10:54 [INFO] - Score calculated for task 42: 90
+2025-08-27 01:10:54 [WARN] - Automatic alert created for task 42 (score=90)
+2025-08-27 01:11:07 [INFO] - Task created (id=43)
+2025-08-27 01:11:14 [INFO] - Score calculated for task 43: 55
+2025-08-27 01:11:55 [INFO] - Task created (id=44)
+2025-08-27 01:12:04 [INFO] - Score calculated for task 44: 47.5
+2025-08-27 01:12:16 [INFO] - Task created (id=45)
+2025-08-27 01:12:28 [INFO] - Score calculated for task 45: 45
+2025-08-27 01:12:45 [INFO] - Task created (id=46)
+2025-08-27 01:12:53 [INFO] - Score calculated for task 46: 45
+2025-08-27 01:13:15 [INFO] - Task created (id=47)
+2025-08-27 01:13:22 [INFO] - Score calculated for task 47: 42.5
+2025-08-27 01:13:34 [INFO] - Task created (id=48)
+2025-08-27 01:13:40 [INFO] - Score calculated for task 48: 42.5
+2025-08-27 01:13:50 [INFO] - Task created (id=49)
+2025-08-27 01:13:57 [INFO] - Score calculated for task 49: 50
+2025-08-27 01:16:27 [INFO] - Task created (id=50)
+2025-08-27 01:16:36 [INFO] - Score calculated for task 50: 50
+2025-08-27 01:16:49 [INFO] - Task created (id=51)
+2025-08-27 01:16:59 [INFO] - Score calculated for task 51: 60
+2025-08-27 01:17:16 [INFO] - Task created (id=52)
+2025-08-27 01:17:23 [INFO] - Score calculated for task 52: 45
+2025-08-27 01:17:35 [INFO] - Task created (id=53)
+2025-08-27 01:17:53 [INFO] - Score calculated for task 53: 60
+2025-08-27 01:18:20 [INFO] - Task created (id=54)
+2025-08-27 01:18:28 [INFO] - Score calculated for task 54: 80
+2025-08-27 01:18:28 [WARN] - Automatic alert created for task 54 (score=80)
+2025-08-27 01:19:32 [INFO] - Task created (id=55)
+2025-08-27 01:19:40 [INFO] - Score calculated for task 55: 90
+2025-08-27 01:19:40 [WARN] - Automatic alert created for task 55 (score=90)
+2025-08-27 01:19:55 [INFO] - Task created (id=56)
+2025-08-27 01:20:01 [INFO] - Score calculated for task 56: 80
+2025-08-27 01:20:01 [WARN] - Automatic alert created for task 56 (score=80)
+2025-08-27 01:20:10 [INFO] - Task created (id=57)
+2025-08-27 01:20:16 [INFO] - Score calculated for task 57: 70
+2025-08-27 01:20:28 [INFO] - Task created (id=58)
+2025-08-27 01:20:36 [INFO] - Score calculated for task 58: 70
+2025-08-27 01:20:51 [INFO] - Task created (id=59)
+2025-08-27 01:20:58 [INFO] - Score calculated for task 59: 80
+2025-08-27 01:20:58 [WARN] - Automatic alert created for task 59 (score=80)
+2025-08-27 01:21:14 [INFO] - Task created (id=60)
+2025-08-27 01:21:21 [INFO] - Score calculated for task 60: 70
+2025-08-27 01:21:45 [INFO] - Task created (id=61)
+2025-08-27 01:21:52 [INFO] - Score calculated for task 61: 67.5
+2025-08-27 01:22:00 [INFO] - Task created (id=62)
+2025-08-27 01:22:11 [INFO] - Score calculated for task 62: 65
+2025-08-27 01:22:19 [INFO] - Task created (id=63)
+2025-08-27 01:22:30 [INFO] - Score calculated for task 63: 62.5
+2025-08-27 01:22:36 [INFO] - Score calculated for task 63: 62.5
+2025-08-27 01:38:21 [INFO] - DB connection OK
+2025-08-27 01:38:21 [INFO] - Server listening on port 3000
+2025-08-27 01:41:04 [INFO] - Task created (id=64)
+2025-08-27 21:16:14 [INFO] - DB connection OK
+2025-08-27 21:16:15 [INFO] - Server listening on port 3000
+2025-08-27 21:21:36 [INFO] - DB connection OK
+2025-08-27 21:21:36 [INFO] - Server listening on port 3000
+2025-08-27 21:23:08 [INFO] - DB connection OK
+2025-08-27 21:23:08 [INFO] - Server listening on port 3000
+2025-08-27 21:26:24 [INFO] - DB connection OK
+2025-08-27 21:26:24 [INFO] - Server listening on port 3000
+2025-08-27 21:26:28 [INFO] - DB connection OK
+2025-08-27 21:26:28 [INFO] - Server listening on port 3000
+2025-08-27 21:30:15 [INFO] - DB connection OK
+2025-08-27 21:30:15 [INFO] - Server listening on port 3000
+2025-08-27 21:30:44 [INFO] - DB connection OK
+2025-08-27 21:30:45 [INFO] - Server listening on port 3000
+2025-08-27 21:31:11 [INFO] - DB connection OK
+2025-08-27 21:31:11 [INFO] - Server listening on port 3000
+2025-08-27 21:31:53 [INFO] - DB connection OK
+2025-08-27 21:31:53 [INFO] - Server listening on port 3000
+2025-08-27 21:32:37 [INFO] - DB connection OK
+2025-08-27 21:32:38 [INFO] - Server listening on port 3000
+2025-08-27 21:32:52 [INFO] - DB connection OK
+2025-08-27 21:32:52 [INFO] - Server listening on port 3000
+2025-08-27 21:35:51 [INFO] - DB connection OK
+2025-08-27 21:35:51 [INFO] - Server listening on port 3000
+2025-08-27 21:35:52 [INFO] - DB connection OK
+2025-08-27 21:35:53 [INFO] - Server listening on port 3000
+2025-08-27 21:35:54 [INFO] - DB connection OK
+2025-08-27 21:35:54 [INFO] - Server listening on port 3000
+2025-08-27 21:49:04 [INFO] - DB connection OK
+2025-08-27 21:49:04 [INFO] - Server listening on port 3000
+2025-08-27 21:56:42 [INFO] - DB connection OK
+2025-08-27 21:56:42 [INFO] - Server listening on port 3000
+2025-08-27 21:58:20 [INFO] - DB connection OK
+2025-08-27 21:58:20 [INFO] - Server listening on port 3000
+2025-08-27 22:00:34 [INFO] - DB connection OK
+2025-08-27 22:00:34 [INFO] - Server listening on port 3000
+2025-08-27 22:31:41 [INFO] - DB connection OK
+2025-08-27 22:31:45 [INFO] - Server listening on port 3000
+2025-08-27 22:34:14 [INFO] - DB connection OK
+2025-08-27 22:34:14 [INFO] - Server listening on port 3000
+2025-08-29 00:24:14 [INFO] - DB connection OK
+2025-08-29 00:24:14 [INFO] - Server listening on port 3000
+2025-08-30 21:40:07 [INFO] - DB connection OK
+2025-08-30 21:40:08 [INFO] - Server listening on port 3000
+2025-09-01 00:29:44 [INFO] - Task created (id=65)
+2025-09-01 00:48:53 [INFO] - Task created (id=66)
+2025-09-01 01:34:46 [INFO] - Task created (id=67)
+2025-09-01 01:51:50 [INFO] - Task created (id=68)
+2025-09-01 01:57:56 [INFO] - Task created (id=69)
+2025-09-01 16:09:43 [INFO] - Task created (id=70)
+2025-09-03 08:54:37 [INFO] - DB connection OK
+2025-09-03 08:54:38 [INFO] - Server listening on port 3000
